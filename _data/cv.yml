@@ -49,9 +49,10 @@ cv:
         start_date: 2025-01
         end_date: present
         highlights:
-          - Worked on autonomous driving systems, contributing to the navigation stack of an autonomous car (Kia Niro).
-          - Developed control algorithms and tested them on a simulated digital twin in the CARLA simulator.
-          - "Tools: ROS2, CARLA, C++."
+          - Work on AERIS, a VTOL quadplane UAV project, from the base-kit hardware integration to the software stack.
+          - Contribute to a ROS 2 / PX4 flight stack (navigation, execution and ground control station) validated in Gazebo SITL simulation.
+          - Set up the PX4 configuration, failsafes, telemetry and video links of the drone, and prepared flight tests.
+          - "Tools: ROS2, PX4, Gazebo, MAVSDK, Python, Docker."
 
       - company: Akkodis Research
         position: Robotics Engineer

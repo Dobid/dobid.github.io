@@ -25,11 +25,11 @@ latest_posts:
   # limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a research scientist currently working on autonomous driving at Akkodis Research.
+I am a research scientist at Akkodis Research, currently working on AERIS, a VTOL quadplane UAV project (flight stack, simulation and AI-based navigation).
 
 I recently graduated from a PhD in Robotics from Paris-Saclay University, completed through an industrial collaboration between [Akkodis Research](https://www.akkodis.com/en/about/innovation) and the [ONERA SAPIA lab](https://www.onera.fr/fr/dtis-unites-de-recherche#sapia).
 
-My doctoral research focused on leveraging Reinforcement Learning (RL) to learn how to fly a Fixed Wing Unmanned Aerial Vehicle (FW-UAV) under wind disturbances. From the skies to the road, I currently shifted my focus to the challenges of autonomous driving and I seek to transfer my experience in RL control to complex automotive environments.
+My doctoral research focused on leveraging Reinforcement Learning (RL) to learn how to fly a Fixed Wing Unmanned Aerial Vehicle (FW-UAV) under wind disturbances. I am now applying this experience to the AERIS project, building the flight stack, simulation and navigation of a VTOL UAV.
 
 My research interests are: robotics (aerial, wheeled, legged...), autonomy (through learning or classical control theory) and deep learning.
 

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as a research scientist in the Autonomous Driving Solutions (ADS) project at Akkodis Research.
+Started as a research scientist at Akkodis Research, working on the AERIS project: a VTOL quadplane UAV with a ROS 2 / PX4 flight stack, Gazebo simulation and onboard AI navigation.
