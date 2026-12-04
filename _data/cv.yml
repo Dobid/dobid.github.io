@@ -95,6 +95,11 @@ cv:
         end_date: 2020-10
 
     Awards:
+      - title: Winner of the 3rd Challenge, Drone Defence Hackathon
+        awarder: Drone Defence Hackathon, Paris
+        date: 2025-11
+        summary: With team DRONERA, developed real-time fusion of thermal and 3D data to instantly identify threats and victims.
+
       - title: Best Student Paper Runner-Up
         awarder: International Conference on Informatics in Control, Automation and Robotics (ICINCO)
         date: 2024
