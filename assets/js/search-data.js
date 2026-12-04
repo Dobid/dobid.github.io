@@ -36,8 +36,8 @@ ninja.data = [{
           section: "News",},{id: "news-i-have-succesfully-defended-my-phd-thesis-titled-reinforcement-learning-based-control-of-a-fixed-wing-uav-under-wind-disturbances-at-paris-saclay-university",
           title: 'I have succesfully defended my PhD thesis titled “Reinforcement learning based control of...',
           description: "",
-          section: "News",},{id: "news-started-as-a-research-scientist-in-the-autonomous-driving-solutions-ads-project-at-akkodis-research",
-          title: 'Started as a research scientist in the Autonomous Driving Solutions (ADS) project at...',
+          section: "News",},{id: "news-started-as-a-research-scientist-at-akkodis-research-working-on-the-aeris-project-a-vtol-quadplane-uav-with-a-ros-2-px4-flight-stack-gazebo-simulation-and-onboard-ai-navigation",
+          title: 'Started as a research scientist at Akkodis Research, working on the AERIS project:...',
           description: "",
           section: "News",},{
         id: 'social-cv',
