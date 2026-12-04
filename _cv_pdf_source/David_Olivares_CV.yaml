@@ -1,0 +1,108 @@
+cv:
+  name: David OLIVARES
+  location: France - Paris Area
+  email: da.olivares@proton.me
+  phone: "+33 6 05 25 73 87"
+  extra_header_text: Driving License
+  sections:
+    Education:
+      - institution: Paris-Saclay University — ONERA — Akkodis Research
+        area: Learning-Based Control of a Fixed-Wing UAV (FW-UAV) Under Wind Disturbances
+        area_on_new_line: true
+        degree: PhD. candidate
+        start_date: "2022"
+        end_date: "2025"
+        highlights:
+          - Investigation of Reinforcement Learning (RL) based techniques for developing autopilot systems
+          - Results on Model-Free RL (PPO/SAC) vs Model-Based RL (TDMPC2) algorithms for attitude control of a FW-UAV under wind disturbances.
+          - Extended this work to the waypoint tracking task, unveiling TDMPC2's greater potential for tracking hard waypoints requiring complex acrobatic maneuvers and robust to gusts of wind.
+      - institution: ECE Paris
+        area: Computer Science — Embedded Systems Major
+        degree: Master of Science
+        start_date: "2016"
+        end_date: "2021"
+        highlights:
+          - "**Relevant courses**: Robotics, Reinforcement Learning, Linux Kernel Programming, Data Structures & Algorithms..."
+      - institution: Ajou University
+        area: South Korea — Software Engineering Dept.
+        degree: Abroad Semester
+        date: Sept – Dec 2018
+        highlights:
+          - "**Relevant courses**: System Programming (GNU/Linux Ubuntu & Raspberry Pi), Data Structures, Operating Systems, Korean"
+    Professional Experience:
+      - company: Akkodis Research
+        position: Paris Area — Research Engineer
+        start_date: 2025-01
+        end_date: present
+        highlights:
+          - AERIS project, a VTOL quadplane UAV, from the hardware integration of the base kit to the software stack.
+          - Contributed to a ROS2 / PX4 flight stack (navigation, execution, ground control station) validated in Gazebo SITL simulation.
+          - PX4 configuration, failsafes, telemetry and video links of the drone, and preparation of flight tests.
+          - "Tools: ROS2, PX4, Gazebo, MAVSDK, Python, Docker."
+      - company: Akkodis Research
+        position: Toulouse — Robotics Engineer
+        start_date: 2021-09
+        end_date: 2022-09
+        highlights:
+          - Gearbodies European Project. Holonomic wheeled robot for non-destructive inspection of composite material made train carbodies.
+          - Development of a navigation stack for the robot to be able to autonomously complete its inspection mission.
+          - "Tools: ROS2, Gazebo, C++, Python, sensor fusion for localization and mapping (time of flight, ultrasound, 2D and 3D LiDARs)."
+      - company: Capgemini Engineering
+        position: Blagnac — R&D Artificial Intelligence & Robotics Engineer Intern
+        start_date: 2021-03
+        end_date: 2021-08
+        highlights:
+          - Designed and implemented Deep Reinforcement Learning models for quadrupedal locomotion of a wheeled/legged robot.
+          - "Tools: OpenAI Gym, Stable Baselines, TensorFlow, PyBullet, Robotics."
+      - company: Safran Electronics & Defense (Safran Data Systems)
+        position: Les Ulis — Integration Validation Verification Engineer Intern
+        start_date: 2020-05
+        end_date: 2020-08
+        highlights:
+          - Improved an automatic benchmark for testing/validating airborne embedded equipment (mission recorder).
+          - "Tested embedded software: commands, encryption, self-diagnose, and video signals."
+          - "Tools: Ruby, military standards, video formats and communications."
+    Projects:
+      - company: "Challenge UTAC-CERAM: Autonomous Vehicle Platooning"
+        position: Final year project, ECE Paris Robotics Team
+        start_date: 2020-09
+        end_date: 2021-05
+      - company: Robotics French Cup
+        position: ECEBORG Robotics Club
+        start_date: 2019-09
+        end_date: 2020-10
+    Awards:
+      - company: Winner of the 3rd Challenge, Drone Defence Hackathon
+        position: Paris
+        date: Nov 2025
+        highlights:
+          - With team DRONERA, developed real-time fusion of thermal and 3D data to instantly identify threats and victims.
+      - company: Best Student Paper Runner-Up
+        position: ICINCO 2024
+        date: "2024"
+        highlights:
+          - Model-free versus model-based reinforcement learning for fixed-wing UAV attitude control under varying wind conditions.
+    Scientific Publications:
+      - "**Olivares D.,** Fournier P., Vasishta P., Marzat J., **An Empirical Study on Temporal Difference Model Predictive Control for Fixed-Wing UAVs under Varying Wind Conditions.** Springer Nature Computer Science (2026).¶https://doi.org/10.1007/s42979-026-04751-w"
+      - "**Olivares D.,** Fournier P., Vasishta P., Marzat J., **Model-Free versus Model-Based Reinforcement Learning for Fixed-Wing UAV Attitude Control Under Varying Wind Conditions.** In Proceedings of the International Conference on Informatics in Control Automation and Robotics - ICINCO (2024). Best student paper runner-up.¶https://doi.org/10.5220/0012946600003822"
+    Summary of Technological Skills:
+      - label: Programming Languages
+        details: C/C++, Python, MATLAB/Simulink.
+      - label: Technologies
+        details: Embedded/Real-time Linux, Raspberry Pi, 3D Printing and Prototyping.
+      - label: Libraries & Frameworks
+        details: ROS2, PyTorch, Stable Baselines, Gymnasium, JSBSim, PyBullet, OpenCV, PCL, Git.
+    Languages:
+      - "**French:** Native \\ \\ \\ \\ **Spanish:** Bilingual \\ \\ \\ \\ **English:** C1 (IELTS 7.5/9, TOEIC 930/990)"
+design:
+  theme: dobid
+  page_size: letterpaper
+  disable_last_updated_date: true
+  show_timespan_in: []
+  margins:
+    entry_area:
+      education_degree_width: 2.8 cm
+locale_catalog:
+  present: Present
+  phone_number_format: international
+  abbreviations_for_months: [Jan, Feb, March, April, May, June, July, Aug, Sept, Oct, Nov, Dec]
